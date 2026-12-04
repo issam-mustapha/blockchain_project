@@ -1,0 +1,16 @@
+{
+  "name": "blockchain-proof",
+  "version": "1.0.0",
+  "description": "Preuve d'antériorité des œuvres numériques - partie Blockchain (Membre A)",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "hh2",
+    "hardhat": "^2.22.0"
+  }
+}
