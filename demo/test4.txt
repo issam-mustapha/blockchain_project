@@ -1,0 +1,10 @@
+Blockchain and PKI Integration Test
+
+Author: Issam Adoch
+Project: Decentralized Copyright Management
+Document ID: TEST-001
+
+This document is protected using SHA-256,
+RSA digital signature and Ethereum blockchain.
+
+this document has been modified by an attacker
